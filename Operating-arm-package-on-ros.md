@@ -37,3 +37,9 @@ ctrl + o
 * source ~/.bashrc
 
 * roslaunch robot_arm_pkg check_motors.launch
+
+
+![Desktop Screenshot 2022 08 04 - 15 18 15 21](https://user-images.githubusercontent.com/109885831/182851786-1becbb19-bdf4-44d2-82d4-36fcbf266d4f.png)
+
+
+
